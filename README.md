@@ -17,8 +17,8 @@
 | System Component | Host / Provider | Live URL |
 |---|---|---|
 | **Web Dashboard** | GitHub Pages | [https://somnostasis.pages.dev](https://somnostasis.pages.dev) |
-| **Serverless API** | Cloudflare Worker | [https://api.somnostasis.workers.dev](https://api.somnostasis.workers.dev) |
-| **API Documentation** | Cloudflare Worker (Swagger UI) | [https://api.somnostasis.workers.dev/docs](https://api.somnostasis.workers.dev/docs) |
+| **Serverless API** | Cloudflare Worker | [https://somnostasis.krishujeniya.workers.dev](https://somnostasis.krishujeniya.workers.dev) |
+| **API Documentation** | Cloudflare Worker (Swagger UI) | [https://somnostasis.krishujeniya.workers.dev/docs](https://somnostasis.krishujeniya.workers.dev/docs) |
 | **Code Repository** | GitHub | [https://github.com/krishujeniya/somnostasis](https://github.com/krishujeniya/somnostasis) |
 
 ---
@@ -299,7 +299,7 @@ vercel --prod --yes
 ```
 
 The production backend will be available at:
-`https://api.somnostasis.workers.dev`
+`https://somnostasis.krishujeniya.workers.dev`
 
 ### Frontend Deployment (GitHub Pages)
 
