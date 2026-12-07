@@ -8,7 +8,7 @@ COPY frontend/ ./
 RUN npm run build
 
 # Stage 2: Install Python dependencies
-FROM python:3.12-slim AS python-builder
+FROM python:3.15-slim AS python-builder
 WORKDIR /app
 
 ENV PYTHONUNBUFFERED=1 \
@@ -26,7 +26,7 @@ COPY requirements.txt ./
 RUN uv pip install --system --prefix=/install -r requirements.txt streamlit
 
 # Stage 3: Minimal Hardened Runtime
-FROM python:3.12-slim AS runner
+FROM python:3.15-slim AS runner
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
     curl \
